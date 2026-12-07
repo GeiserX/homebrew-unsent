@@ -19,6 +19,18 @@ unsent setup   # zsh or bash: from the next shell, your agents run through unsen
 
 The full documentation lives in the [unsent repository](https://github.com/GeiserX/unsent).
 
+## Support this project
+
+Some links below are referral links — using them supports this project at no extra cost to you.
+
+- [Hostinger VPS](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB): up to 20% off your first 12+ month plan.
+- [Railway](https://railway.com?referralCode=QfZlHJ): $20 credit when you upgrade to a paid plan.
+- Every other offer is on the [referrals hub](https://geiserx.github.io/referrals/).
+
+[CashPilot](https://github.com/GeiserX/CashPilot) is a self-hosted dashboard that runs passive-income apps on hardware you already have. What it earns depends on your country, ISP and hardware. Its sign-up links are referral links that also support these projects.
+
+A star on [GitHub](https://github.com/GeiserX/homebrew-unsent) helps other people find the project. You can also back the work on [GitHub Sponsors](https://github.com/sponsors/geiserx) or [Buy Me a Coffee](https://www.buymeacoffee.com/geiser).
+
 ## License
 
 [GPL-3.0-or-later](LICENSE)
